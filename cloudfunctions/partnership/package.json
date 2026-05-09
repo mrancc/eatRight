@@ -1,0 +1,9 @@
+{
+  "name": "partnership",
+  "version": "1.0.0",
+  "description": "亲密关系管理（创建/加入/查看/解绑/共享收藏/对方菜单）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

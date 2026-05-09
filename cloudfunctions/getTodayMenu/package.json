@@ -1,0 +1,9 @@
+{
+  "name": "getTodayMenu",
+  "version": "1.0.0",
+  "description": "获取今日菜单云函数",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "^3.0.4"
+  }
+}

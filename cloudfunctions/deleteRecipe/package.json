@@ -1,0 +1,9 @@
+{
+  "name": "deleteRecipe",
+  "version": "1.0.0",
+  "description": "删除菜谱（带权限校验）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~3.0.4"
+  }
+}

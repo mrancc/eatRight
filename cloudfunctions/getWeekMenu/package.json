@@ -1,0 +1,9 @@
+{
+  "name": "getWeekMenu",
+  "version": "1.0.0",
+  "description": "获取指定日期的菜单（含菜品详情）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~3.0.4"
+  }
+}

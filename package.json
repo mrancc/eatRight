@@ -1,0 +1,23 @@
+{
+  "name": "hao-hao-chi-fan",
+  "version": "1.0.0",
+  "description": "好好吃饭 - 情侣点餐小程序",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "dev:h5": "uni",
+    "build:h5": "uni build"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5000720260410001",
+    "@dcloudio/uni-components": "3.0.0-5000720260410001",
+    "@phosphor-icons/web": "^2.1.2",
+    "vue": "^3.4.21",
+    "wx-server-sdk": "^3.0.4"
+  },
+  "devDependencies": {
+    "@dcloudio/vite-plugin-uni": "3.0.0-5000720260410001",
+    "sharp": "^0.34.5"
+  }
+}

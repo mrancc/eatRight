@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+unpackage/
+dist/
+
+# IDE
+.hbuilderx/
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env
+.env.local
+.env.*.local
+
+# WorkBuddy
+.workbuddy/
+
+# Temp
+*.tmp
+*.bak
